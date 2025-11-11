@@ -1,6 +1,6 @@
 ## Portable Elasticsearch (Docker Compose & Slurm/udocker)
 
-This guide shows two ways to run Elasticsearch in this repo: (1) Docker Compose locally, and (2) Makefile with udocker on a Slurm cluster. Vietnamese version is above.
+This guide shows two ways to run Elasticsearch in this repo: (1) Docker Compose locally, and (2) Makefile with udocker on a Slurm cluster. Vietnamese version is available [here](README_vi.md).
 
 ### Prerequisites
 
