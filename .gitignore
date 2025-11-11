@@ -1,0 +1,34 @@
+# Slurm logs
+elasticsearch_*.log
+elasticsearch_*.err
+
+# Job tracking
+.job_id
+
+# Data volumes
+volumes/
+
+# Environment file (nếu chứa sensitive data)
+# .env
+
+# udocker cache (usually in home directory, but just in case)
+.udocker/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
