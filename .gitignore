@@ -4,6 +4,7 @@ elasticsearch_*.err
 
 # Job tracking
 .job_id
+*.txt 
 
 # Data volumes
 volumes/
